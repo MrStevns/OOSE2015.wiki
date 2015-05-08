@@ -35,7 +35,7 @@ The Projectile objects are depending on the location of the player when they are
 
 And depending on the player rotation, 
 + public void setRotation(float playerRotation) {
-+ rotation = playerRotation;//
++ rotation = playerRotation;
 + }
 
 Projectile Objects have an update method, to calculate their movement and increase their timer(towards their death!)
@@ -77,7 +77,7 @@ The createProjectiles method checks that space is being pressed and that it is n
 
 The method then sets the isJammed boolean to true, and creates projectiles. It is making every newly created projectile first in the list and at the same time making this newly created projectile point to the old projectile, and the old projectile point backwards to the new projectile. 
 + if (firstObj != null) {
-+ firstObj = new ProjectileObj(firstObj);// new projectile														
++ firstObj = new ProjectileObj(firstObj);													
 + firstObj.getNext().setPrev(firstObj); 
 + ....
 
