@@ -12,7 +12,7 @@ The Projectile objects themselves has access to the next and previous element in
 + private ProjectileObj prevObj;
 
 The Projectile Objects have a timer, so that it can be determined when they should die!,
-public int timer;
++ public int timer;
 
 They have position, the placement on the screen, and displacement, the movement on the screen calculated from speed. They also have rotation, their rotation on the screen. 
 + protected Vector2f position, displacement;
