@@ -6,8 +6,8 @@ Projectile class has class pointers to the first and the last element in the lin
 + public ProjectileObj firstObj;
 + private ProjectileObj lastObj;
 
-The Projectile objects themselves has access to the next and previous element in the list, 
 (from ProjectileObj class)
+The Projectile objects themselves has access to the next and previous element in the list, 
 + private ProjectileObj nextObj;
 + private ProjectileObj prevObj;
 
