@@ -4,9 +4,9 @@ Asteroids class, is the class we use to create the asteroids in the game. It's i
 
 The constructor initializes the asteroids by setting the different properties:
 
-Position - Sets a random starting position in the game window
-Scale - Sets a random size of the asteroid.
-tileset - loads a tiles from the graphics
++ Position - Sets a random starting position in the game window
++ Scale - Sets a random size of the asteroid.
++ Tileset - loads a tiles from the graphics
 An image is extracted from this tileset and put in asteroidSprite. The center of rotation is set to the center of the image, in order to rotate the image correctly.
 
 Furthermore the constructer takes two arguments - speed and rotation speed, which dictates the movement speed and the speed of rotation around it itself relatively.
